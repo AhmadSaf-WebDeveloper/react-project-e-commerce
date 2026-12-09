@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+
+@layer base {
+  html {
+     scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+  }
+
+ body {
+  margin: 0;
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  background-color: var(--color-light-background);
+  color: var(--color-body-text);
+}
+ #root {
+    @apply w-full min-h-svh flex flex-col;
+  }
+
+    h1, h2, h3 {
+    @apply text-heading font-bold;
+  }
+}
+
+
+@theme {
+  /* Background & primary colors */
+  --primary-color: rgba(47, 78, 129, 0.637);
+
+  /* Text on light backgrounds */
+  --color-heading: #0f172a;
+  --color-body-text: #475569;
+  --color-text-muted: #475569;
+  --color-light-background: #f8fafc;
+  --color-label: #64748b;
+   --color-topbar: #2b4266;
+  /* Header / dark surfaces */
+  --color-header-bg: rgba(150, 177, 219, 0.85);
+  --color-light: #f8fafc;
+   --color-light-muted: #cbd5e1;
+  --color-accent-light: #5eead4;
+  --color-hover-bg: #1e3a8a;
+  --color-brand: #3b5988;
+  --color-nav-hover: #bfdbfe;
+  /* Accent & link colors */
+  --color-accent: #0f766e;
+  --color-nav-links: #f1f5f9;
+  --color-accent-hover: #115e59;
+
+  /* Borders & spacing */
+  --color-subtle: #e2e8f0;
+  --section-spacing: 80px;
+  --content-width: 70rem;
+  --radius-card: 12px;
+  --radius-pill: 999px;
+
+  /*Utility*/
+  --spacing-section: clamp(1.25rem, 3vw, 2.5rem); /* NEW: fluid padding/gap token */
+}
+
+
+@layer components { 
+  .page-container {
+    @apply w-full max-w-7xl mx-auto px-4 sm:px-8 py-8;
+  }
+
+  .surface-card {
+    @apply bg-white border border-subtle rounded-card shadow-sm;
+  }
+}
